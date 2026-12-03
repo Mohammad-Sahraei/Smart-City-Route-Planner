@@ -7,7 +7,6 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![Algorithm](https://img.shields.io/badge/Algorithm-Dijkstra-orange)
 ![Graph](https://img.shields.io/badge/Data%20Structure-Weighted%20Directed%20Graph-blueviolet)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
 
@@ -41,8 +40,8 @@ You can tune how much traffic matters with two parameters (`alpha` and `beta`), 
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/algorithm-project.git
-cd algorithm-project
+git clone https://github.com/Mohammad-Sahraei/Smart-City-Route-Planner.git
+cd Smart-City-Route-Planner
 pip install -r requirements.txt
 ```
 
@@ -172,13 +171,12 @@ The edge weight depends on the mode:
 ## 📂 Project Structure
 
 ```
-algorithm-project/
+Smart-City-Route-Planner/
 ├── graph.py              # SmartCityGraph class (graph + algorithms)
 ├── main.py               # CLI: input parsing and command processing
 ├── examples/
 │   └── sample_input.txt  # ready-to-run example
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
@@ -210,9 +208,9 @@ algorithm-project/
 
 Contributions, issues and feature requests are welcome! Feel free to open an issue or submit a pull request.
 
-## 📄 License
+## 👤 Author
 
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+**Mohammad Sahraei**, [@Mohammad-Sahraei](https://github.com/Mohammad-Sahraei)
 
 ---
 
